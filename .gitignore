@@ -1,0 +1,8 @@
+bin/
+obj/
+.cpcache/
+.lsp/
+.clj-kondo/
+*.jar
+*.exe
+*.db-journal
